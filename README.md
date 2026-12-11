@@ -59,3 +59,9 @@ I welcome contributions to improve this resource. If you find any errors or have
 
 🤝 مشارکت
 از مشارکت‌ها برای بهبود این منبع استقبال می‌کنم و قدردان هستم. اگر خطایی پیدا کردید یا پیشنهادی برای افزودن واژه‌های جدید دارید، لطفاً یک Issue باز کنید یا Pull Request ارسال کنید
+
+## License
+
+**CC BY 4.0** (Creative Commons Attribution 4.0) — free to use, share and adapt, including commercially, **with credit**:
+"Khosro Reza — Farazheh (farazheh.com)" and a link to this repository. Full text: [LICENSE](LICENSE).
+(Versions published before 2026-12-11 were under the MIT licence.)
